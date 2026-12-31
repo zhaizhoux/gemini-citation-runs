@@ -1,0 +1,41 @@
+{
+  "name": "gemini-citation-runs",
+  "version": "0.1.0",
+  "description": "Map Gemini grounding byte offsets to renderable JavaScript text runs with source indices.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "gemini-citation-runs": "./bin/cli.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhaizhoux/gemini-citation-runs.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-viewer.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "biome lint .",
+    "format:check": "biome format .",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build",
+    "smoke": "node scripts/pack-smoke.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.8",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "🌱 茶。茶。"
+          }
+        ]
+      },
+      "groundingMetadata": {
+        "groundingChunks": [
+          {
+            "web": {
+              "title": "Tea overview",
+              "uri": "https://example.org/tea"
+            }
+          },
+          {
+            "web": {
+              "title": "Tea varieties",
+              "uri": "https://example.org/varieties"
+            }
+          }
+        ],
+        "groundingSupports": [
+          {
+            "segment": {
+              "startIndex": 5,
+              "endIndex": 17,
+              "text": "茶。茶。"
+            },
+            "groundingChunkIndices": [0]
+          },
+          {
+            "segment": {
+              "startIndex": 11,
+              "endIndex": 17,
+              "text": "茶。"
+            },
+            "groundingChunkIndices": [1]
+          }
+        ]
+      }
+    }
+  ]
+}

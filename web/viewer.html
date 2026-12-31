@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Gemini Citation Runs</title>
+    <style>
+      :root { color-scheme: light dark; font: 100%/1.5 system-ui, sans-serif; }
+      body { max-width: 48rem; margin: 4rem auto; padding: 0 1.25rem; }
+      h1 { font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.05; letter-spacing: -.045em; }
+      h2 { font-size: 1.15rem; margin: 2rem 0 .6rem; }
+      input, button { font: inherit; max-width: 100%; }
+      .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+      #status { min-height: 1.5rem; font-size: .9rem; }
+      #answer p { font: 1.35rem/1.7 Georgia, serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+      sup { color: light-dark(#065f50, #7cd9bd); font: bold .65em/1 system-ui, sans-serif; padding-inline: .1em; }
+      li { overflow-wrap: anywhere; }
+      section { border-top: 1px solid light-dark(#b5c4bd, #465850); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Gemini Citation Runs</h1>
+      <p>Open a completed Gemini response to see which sources support each passage. The file stays in your browser.</p>
+      <div class="controls">
+        <label for="file">Response JSON</label>
+        <input type="file" id="file" accept=".json,application/json" />
+        <button type="button" id="demo">Load example</button>
+      </div>
+      <p id="status" role="status"></p>
+      <section><h2>Answer</h2><div id="answer"></div></section>
+      <section><h2>Sources</h2><ol id="sources"></ol></section>
+      <section id="diagnostics" hidden><h2>Unplaced citations</h2><ul id="problems"></ul></section>
+    </main>
+    <!-- inline application -->
+  </body>
+</html>
